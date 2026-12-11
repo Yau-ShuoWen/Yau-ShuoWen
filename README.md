@@ -8,6 +8,7 @@
 
 感谢你的关注，如果能轮着点一个star⭐，我就要开心到旋转3600°口吐各国语言晕过去了：
 
+
 <ruby>谢谢<rt>普通话</rt></ruby>、
 <ruby>谢谢您嘞<rt>北京话</rt></ruby>、
 <ruby>谢谢尔<rt>南昌话</rt></ruby>、
@@ -16,6 +17,7 @@
 <ruby>多谢晒<rt>广州话</rt></ruby>、
 <ruby>謝謝你<rt>台湾华语</rt></ruby>、
 <ruby>谢了哈<rt>四川话</rt></ruby>、
+<ruby>谢谢恁嘞<rt>河南话</rt></ruby>、
 <ruby>老感谢了嗷<rt>东北话</rt></ruby>、
 <ruby>有難う御座います<rt>日语</rt></ruby>、
 <ruby>感謝합니다<rt>韩语</rt></ruby>、
@@ -70,3 +72,16 @@
 <ruby>辛苦了，继续努力<rt>资本家</rt></ruby>、
 <ruby>给您磕一个<rt>终极感谢</rt></ruby>！
 
+<style>
+ruby {
+    ruby-align: center;
+    ruby-position: over;
+    white-space: nowrap;
+}
+ruby rt {
+    text-align: center;
+    font-size: 0.5em;
+    letter-spacing: normal;
+    word-spacing: normal;
+}
+</style>
