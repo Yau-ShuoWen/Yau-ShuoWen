@@ -8,20 +8,6 @@
 
 感谢你的关注，如果能轮着点一个star⭐，我就要开心到旋转3600°口吐各国语言晕过去了：
 
-<style>
-ruby {
-    ruby-align: center;
-    ruby-position: over;
-    white-space: nowrap;
-}
-ruby rt {
-    text-align: center;
-    font-size: 0.5em;
-    letter-spacing: normal;
-    word-spacing: normal;
-}
-</style>
-
 <ruby>谢谢<rt>普通话</rt></ruby>、
 <ruby>谢谢您嘞<rt>北京话</rt></ruby>、
 <ruby>谢谢尔<rt>南昌话</rt></ruby>、
@@ -84,24 +70,3 @@ ruby rt {
 <ruby>爱卿有功<rt>皇帝</rt></ruby>、
 <ruby>辛苦了，继续努力<rt>资本家</rt></ruby>、
 <ruby>给您磕一个<rt>终极感谢</rt></ruby>！
-
-
-<ruby style="ruby-align:center;">谢谢<rt>普通话</rt></ruby>、
-<ruby style="ruby-align:center;">谢谢您嘞<rt>北京话</rt></ruby>、
-<ruby style="ruby-align:center;">01010100 01001000 01011000<rt>计算机 ASCII</rt></ruby>
-
-
-
---------
-
-<ruby>谢谢<rt><span style="display:inline-block;">普通话</span></rt></ruby>、
-<ruby>谢谢您嘞<rt><span style="display:inline-block;">北京话</span></rt></ruby>、
-<ruby>01010100 01001000 01011000<rt><span style="display:inline-block;">计算机 ASCII</span></rt></ruby>
-
-
-
-------------
-
-<ruby>谢谢<rt><nobr>普通话</nobr></rt></ruby>、
-<ruby>谢谢您嘞<rt><nobr>北京话</nobr></rt></ruby>、
-<ruby>01010100 01001000 01011000<rt><nobr>计算机 ASCII</nobr></rt></ruby>
